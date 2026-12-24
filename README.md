@@ -6,6 +6,6 @@ This repo is where we share progress in public. It holds a sanitized build log w
 
 Want to comment, ask a question or follow along? Head to [Discussions](https://github.com/BerryCreativ/jarvis-build-log/discussions). We'll post new milestones there as they ship.
 
-Updates are also posted on X at @It_Was_Blu.
+Updates are also posted on X at @Berry_Creativ.
 
 Berry Creative
