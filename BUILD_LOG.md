@@ -2,6 +2,20 @@
 
 Sanitized milestone updates for Jarvis, newest first. No source code, just what shipped, how it checked out, and what we learned.
 
+## Dec 29, 2026: Waves 64 through 94, and a report that credited the wrong work
+
+The first public update stopped at wave 63, which went live on Dec 23. Wave 94 went live at 4:06 AM CT on Dec 29. Waves 64 through 94 are 31 waves.
+
+A change is tried on a scratch copy first. An independent gate has to pass, and only then is the change applied live. After wave 94, 122 of 122 fast test suites passed on scratch and live.
+
+Much of this stretch went into not letting a report take credit for work it didn't do. Wave 83 made the report separate the existing polish from a saved speech lesson's own effect. The existing polish, already live without the lesson, takes long-turn items from 98 of 105 to 6 of 105, and the average speech score from 87.8 to 99.1. On the current practice data, the lesson's own pass changes 0 extra drafts.
+
+Wave 84 added a preflight check that says hold when the tracker is stale, and waves 87 through 90 put the same line on the other status views, briefs, and plans. When preflight is on hold, wave 94 has the morning reports list the stale pipeline items to re-verify. All three morning reports list the same 4 items.
+
+During wave 91, the first scratch copy accidentally included protected folders. Those scratch copies were deleted unread. Live was unaffected. Wave 92 saved a tool that makes scratch copies and leaves protected folders out of the copy.
+
+Full breakdown: [Discussion #2](https://github.com/BerryCreativ/jarvis-build-log/discussions/2).
+
 ## Dec 23, 2026: Wave 63 is live, and the 7-day practice week is done
 
 ### Why we're building Jarvis
