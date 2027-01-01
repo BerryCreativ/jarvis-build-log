@@ -2,6 +2,20 @@
 
 Sanitized milestone updates for Jarvis, newest first. No source code, just what shipped, how it checked out, and what we learned.
 
+## Jan 1, 2027: Waves 95 through 105, and tests that leaned on live data
+
+Update 2 stopped at wave 94, which went live at 4:06 AM CT on Dec 29. Wave 105 went live at 3:30 AM CT on Dec 31, and it is still the live version.
+
+A lot of this stretch went into making the tests stop leaning on live data. During wave 96, our reviewer found that the existing test suite opened protected test files 30 times and listed protected folders 1,636 times. Waves 97 and 98 closed that: the wave 97 scratch run recorded 0 protected opens and 0 protected listings, and wave 98's live run recorded 0 of each. Wave 97 still had one live failure, a test whose fixture read a real file that changed that morning. Wave 100 passed 127 of 127 on the scratch copy, but live acceptance passed 126 of 127 because of a timing flake, so wave 99 was restored. Wave 100b fixed the flake and went live. Wave 101 added a check on which files a change is allowed to write.
+
+The lesson we keep relearning: a test that reads live data can fail for reasons that have nothing to do with the change being tested.
+
+Waves 103 and 104 built the tools for the launch checks: scorers that score a fresh test set only once, a false-statement grader, a judge harness, and a trial-run tool that does a dry run on a synthetic inbox only. Wave 105 added a link-safety check and records where each draft came from.
+
+The practice week restarted on Dec 31. Day 2 of 7 ran on Jan 1. The audit-packet change has been held twice and is not live. After wave 96, the launch conditions showed as not clear, and Jarvis is still not launched.
+
+Full breakdown: https://github.com/BerryCreativ/jarvis-build-log/discussions/4
+
 ## Dec 29, 2026: Waves 64 through 94, and a report that credited the wrong work
 
 The first public update stopped at wave 63, which went live on Dec 23. Wave 94 went live at 4:06 AM CT on Dec 29. Waves 64 through 94 are 31 waves.
