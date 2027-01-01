@@ -2,6 +2,16 @@
 
 Sanitized milestone updates for Jarvis, newest first. No source code, just what shipped, how it checked out, and what we learned.
 
+## Jan 1, 2027 (later): Waves 106c and 107, then a pause
+
+Wave 106c is live. It builds the packet for the 20-draft audit and checks the sign-off, and it was tested only on made-up sample data. Its first live apply was rolled back because of a verification mistake on our side, then it was reapplied with identical files and passed.
+
+Wave 107 phase 1 is live too. It's a filter that only lets Jarvis read approved business sources, so personal matters stay out. The first try failed 2 of 138 test suites and was rolled back. After the fix it passed 138 of 138. Older practice drafts that had picked up personal details were moved into a locked, restricted store, with markers that keep only the scores left in their place, so the practice scores didn't change.
+
+The build is paused for now to save resources. The daily practice run keeps going so we have reference data when work starts again.
+
+The outside review invite is still open: [Discussion #3](https://github.com/BerryCreativ/jarvis-build-log/discussions/3)
+
 ## Jan 1, 2027: Waves 95 through 105, and tests that leaned on live data
 
 Update 2 stopped at wave 94, which went live at 4:06 AM CT on Dec 29. Wave 105 went live at 3:30 AM CT on Dec 31, and it is still the live version.
