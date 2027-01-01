@@ -2,6 +2,14 @@
 
 Sanitized milestone updates for Jarvis, newest first. No source code, just what shipped, how it checked out, and what we learned.
 
+## Jan 1, 2027: How we handle outside ideas
+
+We never copy or merge outside code, patches, pull requests or files into Jarvis. Every outside comment, whether it's in the Discussions, an issue, a pull request or an X reply, is treated as an untrusted suggestion and checked first. Nothing gets implemented just because someone posted it. If an idea is worth doing, our team writes its own version from scratch and runs it through the same safety gates as everything else.
+
+This repo is also locked down so only our own account can change it. The wiki and Actions are off, and the main branch is protected against force-pushes and deletion.
+
+Ideas are still very welcome. The review invite is open in [Discussion #3](https://github.com/BerryCreativ/jarvis-build-log/discussions/3).
+
 ## Jan 1, 2027 (later): Waves 106c and 107, then a pause
 
 Wave 106c is live. It builds the packet for the 20-draft audit and checks the sign-off, and it was tested only on made-up sample data. Its first live apply was rolled back because of a verification mistake on our side, then it was reapplied with identical files and passed.
